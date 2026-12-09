@@ -13,8 +13,8 @@
 ![macOS](https://img.shields.io/badge/macOS-planned-999999?logo=apple&logoColor=white)
 ![iOS](https://img.shields.io/badge/iOS-planned-999999?logo=apple&logoColor=white)
 
-![sing-box](https://img.shields.io/badge/sing--box-1.13.15-6E40C9)
-![Xray-core](https://img.shields.io/badge/Xray--core-26.3.27-2EA043)
+![sing-box](https://img.shields.io/badge/sing--box-1.14.8-6E40C9)
+![Xray-core](https://img.shields.io/badge/Xray--core-26.11.9-2EA043)
 ![Kotlin](https://img.shields.io/badge/Kotlin-2.4.10-7F52FF?logo=kotlin&logoColor=white)
 ![Compose Multiplatform](https://img.shields.io/badge/Compose%20Multiplatform-1.11.1-4285F4?logo=jetpackcompose&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-21-ED8B00?logo=openjdk&logoColor=white)
@@ -95,8 +95,8 @@ One codebase and one interface for Android and Windows.
 
 | Component | Version |
 |---|---|
-| sing-box | 1.13.15 |
-| Xray-core | 26.3.27 |
+| sing-box | 1.14.8 |
+| Xray-core | 26.11.9 |
 | hev-socks5-tunnel (Android TUN) | from SocksTun 8.0 |
 | Kotlin | 2.4.10 |
 | Compose Multiplatform | 1.11.1 |
@@ -131,7 +131,7 @@ The core versions are pinned and every downloaded archive is verified by its SHA
 
 ## 💬 Contact
 
-Questions and news: [Telegram](https://t.me/LockAway_bot)
+Questions and news: [Telegram](https://t.me/LockClient)
 
 ---
 
@@ -140,3 +140,12 @@ Questions and news: [Telegram](https://t.me/LockAway_bot)
 **LockAway Client** — one client, every platform, full control over your connection.
 
 </div>
+
+## ⚖️ Legal notice
+
+LockAway Client is client software only. It does **not** provide VPN services, servers or subscriptions,
+and it does not ship with any built-in servers. All servers and subscriptions are added by the user,
+who is solely responsible for where they come from and for using them in accordance with the laws of
+their country and the terms of their provider.
+
+The software is provided "as is", without warranty of any kind.

@@ -13,8 +13,8 @@
 ![macOS](https://img.shields.io/badge/macOS-в%20планах-999999?logo=apple&logoColor=white)
 ![iOS](https://img.shields.io/badge/iOS-в%20планах-999999?logo=apple&logoColor=white)
 
-![sing-box](https://img.shields.io/badge/sing--box-1.13.15-6E40C9)
-![Xray-core](https://img.shields.io/badge/Xray--core-26.3.27-2EA043)
+![sing-box](https://img.shields.io/badge/sing--box-1.14.8-6E40C9)
+![Xray-core](https://img.shields.io/badge/Xray--core-26.11.9-2EA043)
 ![Kotlin](https://img.shields.io/badge/Kotlin-2.4.10-7F52FF?logo=kotlin&logoColor=white)
 ![Compose Multiplatform](https://img.shields.io/badge/Compose%20Multiplatform-1.11.1-4285F4?logo=jetpackcompose&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-21-ED8B00?logo=openjdk&logoColor=white)
@@ -94,8 +94,8 @@ LockAway Client подключается к вашим VPN-серверам и �
 
 | Компонент | Версия |
 |---|---|
-| sing-box | 1.13.15 |
-| Xray-core | 26.3.27 |
+| sing-box | 1.14.8 |
+| Xray-core | 26.11.9 |
 | hev-socks5-tunnel (TUN на Android) | из SocksTun 8.0 |
 | Kotlin | 2.4.10 |
 | Compose Multiplatform | 1.11.1 |
@@ -130,7 +130,7 @@ LockAway Client подключается к вашим VPN-серверам и �
 
 ## 💬 Связь
 
-Вопросы и новости: [Telegram](https://t.me/LockAway_bot)
+Вопросы и новости: [Telegram](https://t.me/LockClient)
 
 ---
 
@@ -139,3 +139,12 @@ LockAway Client подключается к вашим VPN-серверам и �
 **LockAway Client** — один клиент, все платформы, полный контроль над подключением.
 
 </div>
+
+## ⚖️ Правовая информация
+
+LockAway Client — это только клиентское программное обеспечение. Он **не** предоставляет VPN-услуги,
+серверы или подписки и не содержит встроенных серверов. Все серверы и подписки пользователь добавляет
+сам и самостоятельно отвечает за их происхождение и за использование в соответствии с законодательством
+своей страны и условиями своего провайдера.
+
+Программа предоставляется «как есть», без каких-либо гарантий.
