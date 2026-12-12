@@ -1,8 +1,6 @@
 <div align="center">
 
-# 🔒 LockAway Client
-
-**Кроссплатформенный VPN-клиент на базе sing-box и Xray-core**
+[![LockAway Client](https://raw.githubusercontent.com/memida1/Lock_Client/main/logo/rus.png)](https://github.com/memida1/Lock_Client)
 
 [![English](https://img.shields.io/badge/lang-English-555?style=for-the-badge)](README.md)
 [![Русский](https://img.shields.io/badge/язык-Русский-1f6feb?style=for-the-badge)](README.ru.md)
